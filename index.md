@@ -41,14 +41,14 @@ He currently builds AI systems for the New York Unified Court System, teaches Re
 
 ## Identifiers and profiles
 
-- Google Scholar: (https://scholar.google.com/citations?user=a6w_i-0AAAAJ)
-- ORCID: (https://orcid.org/0000-0002-3352-4076)
-- LinkedIn: (https://www.linkedin.com/in/jamesbwilliams/)
-- arXiv: (https://arxiv.org/abs/2607.28869)
-- alphaXiv: (https://www.alphaxiv.org/@james-bryan-williams)
-- ResearchGate: (https://www.researchgate.net/profile/James-Williams-21)
-- Avvo: (https://www.avvo.com/attorneys/14604-ny-james-williams-5412319.html)
-- SSRN author page: (https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=1590749)
+- Google Scholar: <https://scholar.google.com/citations?user=a6w_i-0AAAAJ>
+- ORCID: <https://orcid.org/0000-0002-3352-4076>
+- LinkedIn: <https://www.linkedin.com/in/jamesbwilliams/>
+- arXiv: <https://arxiv.org/abs/2607.28869>
+- alphaXiv: <https://www.alphaxiv.org/@james-bryan-williams>
+- ResearchGate: <https://www.researchgate.net/profile/James-Williams-21>
+- Avvo: <https://www.avvo.com/attorneys/14604-ny-james-williams-5412319.html>
+- SSRN author page: <https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=1590749>
 
 ## Publications
 
