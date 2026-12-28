@@ -54,48 +54,48 @@ He currently builds AI systems for the New York Unified Court System, teaches Re
 
 ### Law and Regulation
 
-- James Williams. *From Process to Evidence: How Computing Can Ground Appropriate Reliance on Legal AI*, arXiv:2607.28869, 2026.
-- James Williams. *AI and Inventorship: An Engineering Perspective on the Current Debate*, preprint, 2022.
-- Stephanie Dangel, Margaret Hagan, James Williams. *Reimagining Today’s Legal Education for Tomorrow’s Lawyers: The Role of Legal Design, Technology and Innovation*, in Antoine Masson and Gavin Robinson, *Mapping Legal Innovation: Trends and Perspectives*, Springer, 2021, pp. 383–413.
-- James Williams, Jens Weber. *The American Law Institute’s Principles on Software Contracts and their Ramifications for Software Engineering Research* (NIER track), Proceedings of the 33rd International Conference on Software Engineering (ICSE), 2011.
+- James Williams. [*From Process to Evidence: How Computing Can Ground Appropriate Reliance on Legal AI*](https://arxiv.org/abs/2607.28869), arXiv:2607.28869, 2026.
+- James Williams. [*AI and Inventorship: An Engineering Perspective on the Current Debate*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4064320), preprint, 2022. [Summary](https://uvicjames.github.io/ai-inventorship-2022-brief/)
+- Stephanie Dangel, Margaret Hagan, James Williams. [*Reimagining Today’s Legal Education for Tomorrow’s Lawyers: The Role of Legal Design, Technology and Innovation*](https://doi.org/10.1007/978-3-030-47447-8_16), in Antoine Masson and Gavin Robinson, *Mapping Legal Innovation: Trends and Perspectives*, Springer, 2021, pp. 383–413.
+- James Williams, Jens Weber. [*The American Law Institute’s Principles on Software Contracts and their Ramifications for Software Engineering Research*](https://doi.org/10.1145/1985793.1985963) (NIER track), Proceedings of the 33rd International Conference on Software Engineering (ICSE), 2011.
 
 ### Privacy, genomics and health data
 
-- Yaniv Erlich, James Williams, et al. *Redefining Genomic Privacy: Trust and Empowerment*, PLoS Biology 12(11): e1001983, 2014.
-- James Williams. *Social Networking Applications in Health Care: Threats to the Privacy and Security of Health Information*, Proceedings of the 2010 ICSE Workshop on Software Engineering in Health Care, 2010.
-- Paul R. Burton, Madeleine Murtagh, Andrew Boyd, James Williams, et al. *Data Safe Havens in Health Research and Healthcare*, Bioinformatics 31(20): 3241–3248, 2015.
-- James Williams, Jens Weber. *Social Networks for Health Care: Addressing Regulatory Gaps with Privacy-by-Design*, Proceedings of the IEEE Conference on Privacy, Security and Trust, Ottawa, 2010, pp. 134–143.
-- James Williams, Jens Weber. *The Regulation of Personal Health Record Systems in Canada*, Canadian Journal of Law and Technology 8(2), 2010.
-- James Williams, Megan Vis-Dunbar, Jens Weber. *First Nations Privacy and Modern Health Care Delivery*, Indigenous Law Journal 10(1): 101, 2011.
-- Jens Weber, James Williams. *Beyond Privacy Policies: Assessing Inherent Privacy Risks of Consumer Health Services*, Proceedings of the 2011 IEEE Conference on Privacy, Security and Trust, Montreal, 2011.
-- James Williams, Jens Weber, Megan Vis-Dunbar. *Reconciling Individualistic and Communal Notions of Privacy*, 2011.
-- James Williams, Jens H. Weber-Jahnke. *Methodologies & Tools in Support of Reconciling Aboriginal Privacy Goals and eHealth Infrastructure Objectives*, IPIRG, University of Victoria, 2011.
+- Yaniv Erlich, James Williams, et al. [*Redefining Genomic Privacy: Trust and Empowerment*](https://doi.org/10.1371/journal.pbio.1001983), PLoS Biology 12(11): e1001983, 2014.
+- James Williams. [*Social Networking Applications in Health Care: Threats to the Privacy and Security of Health Information*](https://doi.org/10.1145/1809085.1809091), Proceedings of the 2010 ICSE Workshop on Software Engineering in Health Care, 2010.
+- Paul R. Burton, Madeleine Murtagh, Andrew Boyd, James Williams, et al. [*Data Safe Havens in Health Research and Healthcare*](https://doi.org/10.1093/bioinformatics/btv279), Bioinformatics 31(20): 3241–3248, 2015.
+- James Williams, Jens Weber. [*Social Networks for Health Care: Addressing Regulatory Gaps with Privacy-by-Design*](https://doi.org/10.1109/PST.2010.5593252), Proceedings of the IEEE Conference on Privacy, Security and Trust, Ottawa, 2010, pp. 134–143.
+- James Williams, Jens Weber. [*The Regulation of Personal Health Record Systems in Canada*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:9yKSN-GCB0IC), Canadian Journal of Law and Technology 8(2), 2010.
+- James Williams, Megan Vis-Dunbar, Jens Weber. [*First Nations Privacy and Modern Health Care Delivery*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:WF5omc3nYNoC), Indigenous Law Journal 10(1): 101, 2011.
+- Jens Weber, James Williams. [*Beyond Privacy Policies: Assessing Inherent Privacy Risks of Consumer Health Services*](https://doi.org/10.1109/PST.2011.5971988), Proceedings of the 2011 IEEE Conference on Privacy, Security and Trust, Montreal, 2011.
+- James Williams, Jens Weber, Megan Vis-Dunbar. [*Reconciling Individualistic and Communal Notions of Privacy*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:rO6llkc54NcC), 2011.
+- James Williams, Jens H. Weber-Jahnke. [*Methodologies & Tools in Support of Reconciling Aboriginal Privacy Goals and eHealth Infrastructure Objectives*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:dshw04ExmUIC), IPIRG, University of Victoria, 2011.
 
 ### Health software, regulation and liability
 
-- Jens Weber, Morgan Price, James Williams. *Software Engineering in Health Care: Is It Really Different? And How to Gain Impact*, Proceedings of the 5th International Workshop on Software Engineering in Health Care, ICSE, 2013.
-- James Williams, Jens Weber. *Regulation of Patient Management Software*, Health Law Journal 18: 73, 2010.
-- Craig Kuziemsky, James Williams, Jens Weber. *Towards Electronic Health Record Support for Collaborative Processes*, Proceedings of the 3rd Workshop on Software Engineering in Health Care, ICSE, 2011, pp. 32–39.
-- Craig Kuziemsky, Jens Weber, James Williams. *Engineering the Healthcare Collaboration Space*, 4th International Workshop on Software Engineering in Health Care, ICSE, 2012.
-- Jens Weber, James Williams. *The Smart Internet as a Catalyst for Health Care Reform: Opportunities and Challenges*, in *Smart Internet Technologies*, Lecture Notes in Computer Science 6400, Springer, 2010, pp. 27–48.
-- Jens H. Weber-Jahnke, Anissa Agah, James Williams. *Consumer Health Informatics Services: A Taxonomy*, IPIRG technical report, University of Victoria, 2011.
-- James Williams, Craig Kuziemsky. *Institutional Liability in the E-Health Era*, Canadian Journal of Law and Technology 9(1), 2011.
-- James Williams, Craig Kuziemsky. *Negligence and the Challenge of Collaborative Care*, SSRN 1911943, 2011.
-- Jens Weber, James Williams, Craig Kuziemsky. *Reducing the Footprint of Certifiable Health Software during Early Stage Development*, Proceedings of the 3rd Workshop on Software Engineering in Health Care, ICSE, 2011, pp. 24–31.
+- Jens Weber, Morgan Price, James Williams. [*Software Engineering in Health Care: Is It Really Different? And How to Gain Impact*](https://doi.org/10.1109/SEHC.2013.6602469), Proceedings of the 5th International Workshop on Software Engineering in Health Care, ICSE, 2013.
+- James Williams, Jens Weber. [*Regulation of Patient Management Software*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:d1gkVwhDpl0C), Health Law Journal 18: 73, 2010.
+- Craig Kuziemsky, James Williams, Jens Weber. [*Towards Electronic Health Record Support for Collaborative Processes*](https://doi.org/10.1145/1987993.1988002), Proceedings of the 3rd Workshop on Software Engineering in Health Care, ICSE, 2011, pp. 32–39.
+- Craig Kuziemsky, Jens Weber, James Williams. [*Engineering the Healthcare Collaboration Space*](https://doi.org/10.1109/SEHC.2012.6227009), 4th International Workshop on Software Engineering in Health Care, ICSE, 2012.
+- Jens Weber, James Williams. [*The Smart Internet as a Catalyst for Health Care Reform: Opportunities and Challenges*](https://doi.org/10.1007/978-3-642-16599-3_3), in *Smart Internet Technologies*, Lecture Notes in Computer Science 6400, Springer, 2010, pp. 27–48.
+- Jens H. Weber-Jahnke, Anissa Agah, James Williams. [*Consumer Health Informatics Services: A Taxonomy*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:M3ejUd6NZC8C), IPIRG technical report, University of Victoria, 2011.
+- James Williams, Craig Kuziemsky. [*Institutional Liability in the E-Health Era*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:u5HHmVD_uO8C), Canadian Journal of Law and Technology 9(1), 2011. [Summary](https://uvicjames.github.io/institutional_liability_ehealth_2011_brief/)
+- James Williams, Craig Kuziemsky. [*Negligence and the Challenge of Collaborative Care*](https://ssrn.com/abstract=1911943), SSRN 1911943, 2011.
+- Jens Weber, James Williams, Craig Kuziemsky. [*Reducing the Footprint of Certifiable Health Software during Early Stage Development*](https://doi.org/10.1145/1987993.1988001), Proceedings of the 3rd Workshop on Software Engineering in Health Care, ICSE, 2011, pp. 24–31.
 
 ### Infrastructure resilience and systems
 
-- James Williams. *Critical Flow Centrality Measures on Interdependent Networks with Time-Varying Demands*, International Journal of Critical Infrastructure Protection 35: 100462, 2021.
-- James Williams, Mark Fox, Steve Easterbrook. *A Constraint-based Decision Support System for Capacity Planning in Interdependent, Evolving Urban Systems*, in *The City and Complexity: Life, Design and Commerce in the Built Environment*, AMPS 2020 Conference Proceedings, 2021.
+- James Williams. [*Critical Flow Centrality Measures on Interdependent Networks with Time-Varying Demands*](https://doi.org/10.1016/j.ijcip.2021.100462), International Journal of Critical Infrastructure Protection 35: 100462, 2021.
+- James Williams, Mark Fox, Steve Easterbrook. [*A Constraint-based Decision Support System for Capacity Planning in Interdependent, Evolving Urban Systems*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:GnPB-g6toBAC), in *The City and Complexity: Life, Design and Commerce in the Built Environment*, AMPS 2020 Conference Proceedings, 2021.
 
 ### 3D information retrieval
 
-- James Williams, Shane Scott, S. Wedig, Timur Hindanov, C. Roedig. *Data Management Challenges for Internet-scale 3D Search Engines*, arXiv:2209.03913, 2022.
+- James Williams, Shane Scott, S. Wedig, Timur Hindanov, C. Roedig. [*Data Management Challenges for Internet-scale 3D Search Engines*](https://arxiv.org/abs/2209.03913), arXiv:2209.03913, 2022.
 
 ## Theses and dissertations
 
-- James Williams. *Computational Methods for Resilience Analysis in Interdependent Urban Infrastructure Systems*, PhD dissertation, University of Toronto, 2024.
-- James Williams. *Unrealization Approaches to Privacy-Preserving Data Mining*, MSc thesis, University of Victoria, 2011.
+- James Williams. [*Computational Methods for Resilience Analysis in Interdependent Urban Infrastructure Systems*](https://utoronto.scholaris.ca/items/6029915d-dfef-4e7e-9ea3-0bfc315cd97d/full), PhD dissertation, University of Toronto, 2024.
+- James Williams. [*Unrealization Approaches to Privacy-Preserving Data Mining*](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=a6w_i-0AAAAJ&citation_for_view=a6w_i-0AAAAJ:Y0pCki6q_DkC), MSc thesis, University of Victoria, 2011.
 
 ## Professional Service
 
